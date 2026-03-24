@@ -31,3 +31,12 @@ Long story here:
 1. [GitHub's instructions on Git](https://docs.github.com/en/get-started/using-git), 
 1. [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
 1. About commits: [Simplethread: What Makes a Good Git Commit](https://www.simplethread.com/what-makes-a-good-git-commit/), [DEV Community: What makes a good commit](https://dev.to/gajus/what-makes-a-good-commit-3plh), also worth to consider [Conventional Commit](https://www.conventionalcommits.org/)
+
+# What Should You Know?
+
+Full stack, eventually. But one can specify also to either frontend or backend development... 
+1. C++ for backend development
+   * [SQL](https://en.wikipedia.org/wiki/SQL) for database stuff...
+1. REST conventions (or strictly, [HATEOS](https://en.wikipedia.org/wiki/HATEOAS)), [JSON](https://en.wikipedia.org/wiki/JSON), [WebSocket](https://en.wikipedia.org/wiki/WebSocket)
+1. zzz for frontend development (HTML, CSS, JS/TS/etc, obviously some yet to be defined frameworks)
+1. TBD...
