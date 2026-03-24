@@ -1,6 +1,12 @@
 # Deployment
 
-One potential, perhaps typical deployment depicted below. In some very small and slow paced events, everything can be run within a single laptop. In  intense events, there could be perhaps bunch finish line officials each having their own mobile devices, several enrollment officials to type in competitors, and tupald and Database can be hosted by a SaaS cloud. 
+One potential, perhaps typical deployment depicted below. In some very small and slow paced events, everything can be run within a single laptop. In  intense events, there could be perhaps bunch finish line officials each having their own mobile devices, several enrollment officials to type in competitors, and tupald and Database can be hosted by a SaaS cloud.
+
+Few requirements about the clients:
+* FinishLineClient must be usable from officials' own devices, preferrably without app installations (e.g. webapp)
+* EnrollmentClient and BackOfficeClient must be usable with keyboard
+
+These requirements give room for different implementaiton scenarious, such as making a single webapp for all, with responsive SPA. 
 
 ```mermaid
 ---
@@ -33,9 +39,11 @@ classDiagram
 
   namespace desktop_device {
     class EnrollmentClient {
-      <<ui>>
+      <<gui>>
     }
+  }
 
+  namespace backoffice_device {
     class BackOfficeClient {
       <<app>>
     }
@@ -54,7 +62,7 @@ classDiagram
 
   FinishLineClient "0..*" ..> tupald
   EnrollmentClient "0..*" ..> tupald
-  BackOfficeClient "0..*" ..> tupald
+  BackOfficeClient "0..*" ..> tupald : <rest>
   tupald ..> Database
 
 ```
