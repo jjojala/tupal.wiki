@@ -13,9 +13,9 @@ The above implies parallelism, which can be achieved either by peer-to-peer arch
 
 To put vision briefly, we want a light system for small events, ran quickly with small staff and with light, or no setup.
 
-# How to contribute?
+# How to Contribute?
 
-The typical way, shortly:
+The typical github-way, shortly:
 1. Fork,
 1. Clone,
 1. Make your moves
