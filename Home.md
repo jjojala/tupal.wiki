@@ -30,3 +30,4 @@ Long story here:
 # Code of Conduct
 1. [GitHub's instructions on Git](https://docs.github.com/en/get-started/using-git), 
 1. [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
+1. About commits: [Simplethread: What Makes a Good Git Commit](https://www.simplethread.com/what-makes-a-good-git-commit/), [DEV Community: What makes a good commit](https://dev.to/gajus/what-makes-a-good-commit-3plh), also worth to consider [Conventional Commit](https://www.conventionalcommits.org/)
