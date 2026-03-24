@@ -3,8 +3,8 @@
 
 World is full of race timing systems. This is yet another... :-) Of course the requirements and demands vary, and these are ours:
 1. **Finish line functions** done literally from the "finish line", often outside in harsh conditions, without wired electricity (though, with network connectivity), optimized for:
-   a. multiple finish line officials, due events where the finish line may be busy (a lot of competitors finish within short timeframe)
-   b. quick to use (the same reason), e.g. entering bib's should be quick, taking time with one push etc...   
+   * multiple finish line officials, due events where the finish line may be busy (a lot of competitors finish within short timeframe)
+   * quick to use (the same reason), e.g. entering bib's should be quick, taking time with one push etc...   
 1. **Backoffice functions** (establishing a competition, forming categories, etc) are not in focus, may be done even from the command line!
 1. **Enrolling to the event** is optimized for desktop (filling forms, lot of typing), for simultaneous use (short enrollment timeframe requires parallelism)
 1. We run on a reliable network connectivity.
