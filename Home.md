@@ -27,7 +27,7 @@ The typical way, shortly:
 Long story here:
 [GitHub's instructions for contributions](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project)
 
-Be aware also:
+#Code of Conduct
 1. [GitHub's instructions on Git](https://docs.github.com/en/get-started/using-git),
 1. 
 1. (C++ Core Guidelines)[https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines]
