@@ -1,3 +1,52 @@
+# Data Model
+
+```mermaid
+---
+title: Data Model
+config:
+  class:
+    hideEmptyMembersBox: true
+---
+classDiagram
+  class Competition {
+    +title: string
+    +date: date_time
+  }
+
+  class StartGroup {
+    +title: string
+    +first_start_time: date_time
+    +first_bib: int
+  }
+
+  class CompetitionClass {
+    +title: string
+  }
+
+  class Competitor {
+    +bib: int
+    +name: string
+    +start_time_offset: duration
+    +date_time finish_time: date_time
+    +status: competitor_status
+  }
+
+  class competitor_status {
+    <<enumeration>>
+    NA
+    DNS
+    DNF
+    DSQ
+  }
+
+  Competition <-- "*" StartGroup
+  Competition <-- "*" CompetitionClass
+  Competition <-- "*" Competitor
+  StartGroup <-- "*" CompetitionClass
+  CompetitionClass <-- "*" Competitor
+  
+```
+
 # Deployment
 
 One potential, perhaps typical deployment depicted below. In some very small and slow paced events, everything can be run within a single laptop. In  intense events, there could be perhaps bunch finish line officials each having their own mobile devices, several enrollment officials to type in competitors, and tupald and Database can be hosted by a SaaS cloud.
