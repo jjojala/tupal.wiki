@@ -109,9 +109,9 @@ classDiagram
   EnrollmentOfficial ..> EnrollmentClient
   ResultsServiceOfficial ..>BackOfficeClient
 
-  FinishLineClient "0..*" ..> tupald
-  EnrollmentClient "0..*" ..> tupald
-  BackOfficeClient "0..*" ..> tupald : <rest>
+  FinishLineClient "0..*" ..> tupald : rest
+  EnrollmentClient "0..*" ..> tupald : rest
+  BackOfficeClient "0..*" ..> tupald : rest
   tupald ..> Database
 
 ```
